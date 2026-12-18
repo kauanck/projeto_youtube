@@ -36,7 +36,7 @@ O projeto foi desenvolvido com o objetivo de praticar desenvolvimento mobile, co
 ### 2. Clonar o repositório
 
 ```bash
-git clone https://github.com/Chaveboyy/projeto_youtube.git
+git clone https://github.com/kauanck/projeto_youtube.git
 ```
 
 Entre na pasta:
