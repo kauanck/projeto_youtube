@@ -1,0 +1,25 @@
+import 'package:flutter/widgets.dart';
+
+class Inscricoes extends StatefulWidget {
+  const Inscricoes({super.key});
+
+  @override
+  State<Inscricoes> createState() => _InscricoesState();
+}
+
+class _InscricoesState extends State<Inscricoes> {
+  @override
+  Widget build(BuildContext context) {
+    // ignore: avoid_unnecessary_containers
+    return Container(
+      child: Center(
+        child: Text(
+          "Inscrições",
+          style: TextStyle(
+            fontSize: 25,
+          ),
+        ),
+      ),
+    );
+  }
+}
